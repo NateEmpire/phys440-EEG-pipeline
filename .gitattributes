@@ -1,0 +1,7 @@
+adhdata.csv filter=lfs diff=lfs merge=lfs -text
+results/** filter=lfs diff=lfs merge=lfs -text
+final/adhdata.csv filter=lfs diff=lfs merge=lfs -text
+final/**/*.npy filter=lfs diff=lfs merge=lfs -text
+final/**/*.pt filter=lfs diff=lfs merge=lfs -text
+**/*.pt filter=lfs diff=lfs merge=lfs -text
+**/*.npy filter=lfs diff=lfs merge=lfs -text
