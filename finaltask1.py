@@ -621,8 +621,7 @@ class EEGCNN(nn.Module):
         Returns:
             torch.Tensor: Embedding tensor of shape "(batch, 128)".
         """
-o
-        x = self.network(eeg)
+       x = self.network(eeg)
         return x.squeeze(-1)
 
 
