@@ -1,4 +1,5 @@
-Code present on Git written by Nathanael (NateEmpire) (encompassing task1.py and subsequent scripts --> finaltask1.py, run.sh, channel_comparison.py, plotting.py...)
+code encompassing task1.py and subsequent scripts --> finaltask1.py, run.sh, channel_comparison.py, plotting.py...  
+      written by Nathanael (NateEmpire)
 
 task1.py --> main EEG pipeline but with old comments
 finaltask1.py --> updated/organized and commented final version of task1.py 
